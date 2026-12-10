@@ -69,6 +69,24 @@ h1 em,h2 em{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight
 @keyframes bob{50%{translate:0 -9px}}
 @media(max-width:1000px){.hero2-grid{grid-template-columns:minmax(0,1fr)}.showcase{margin-top:26px}.showcase-frame{--ry:0deg;--rx:0deg}.proof{grid-template-columns:1fr 1fr}.proof li:nth-child(3){border-left:0}.proof li:nth-child(n+3){border-top:1px solid #e8e4d61c}}
 @media(max-width:700px){.showcase-frame{padding:5px;border-radius:18px}.showcase video{border-radius:13px}.film-toggle{top:12px;right:12px;width:28px;height:28px}.float-chip{position:static;animation:none;margin-top:12px}.float-chip small{font-size:11px}.proof{margin-top:30px}.proof li{padding:17px 16px}.proof b{font-size:14px}}
+/* phones and tablets: nothing sits on top of anything */
+@media(max-width:1000px){.showcase{display:grid;grid-template-columns:1fr 1fr;gap:10px}.showcase-frame{grid-column:1/-1;transform:none}.float-chip{position:static;animation:none;margin:0;justify-content:center}}
+/* phone layout */
+@media(max-width:700px){
+.wrap{width:calc(100% - 40px)}
+.masthead{min-height:72px}.masthead .nav-sections{display:none}.masthead .brand{gap:9px}.masthead .brand img{width:52px}.masthead .brand .brand-english{width:52px}.studio{min-height:40px;padding:6px 8px 6px 15px;gap:8px;font-size:13px}.studio span{width:22px;height:22px}
+.hero2{padding-block:30px 40px}.hero2-grid{gap:34px}.hero2-copy{text-align:center}.badge{margin-bottom:18px;font-size:10px}
+.hero2 h1{font-size:clamp(34px,11.2vw,54px);line-height:1.04}.hero2 .lead{margin:18px auto 24px;max-width:34ch;font-size:16px;text-wrap:balance}
+.actions{flex-direction:column;align-items:stretch;gap:10px}.actions .button{width:100%;min-height:54px;font-size:15px}
+.play-note{max-width:32ch;margin:16px auto 0;text-align:center;font-size:12.5px;text-wrap:balance}
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:0}.showcase-frame{grid-column:1/-1;transform:none}
+.float-chip{flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;margin:0;padding:16px 8px;text-align:center;font-size:13px}.float-chip small{margin-top:2px;font-size:11px}.float-chip b{font-size:30px;line-height:24px}.float-chip .sound{height:24px}
+.proof{margin-top:12px;border-radius:20px;text-align:center}.proof li{padding:18px 10px}.proof b{font-size:13.5px;line-height:1.4}.proof span{display:block;margin-top:5px;font-size:12px;line-height:1.45;text-wrap:balance}
+.reader{padding-block:56px}.reader-layout{gap:30px}.reader-copy{text-align:center}.reader-copy .kicker{justify-content:center}.reader-copy>p:not(.kicker){margin-inline:auto;text-wrap:balance}.choice{text-align:left}.screen-caption{margin-bottom:0}.reader-stage{min-height:0;padding-block:6px}.reader-device{width:62%}
+.details{padding-block:56px}.details h2{text-align:center;text-wrap:balance}.detail-grid{margin-top:26px;gap:12px}.detail-grid article{padding:26px 22px 12px;text-align:center}.detail-grid article::before{margin-inline:auto;margin-bottom:18px}.detail-grid p{margin-inline:auto}
+.outro-inner{padding-block:48px;gap:26px;text-align:center}.outro p{margin-inline:auto}.outro .play-note{margin-top:16px}
+footer{flex-direction:column;align-items:center;gap:16px;padding-block:28px 32px}
+}
 </style>
 </head>
 <body>
