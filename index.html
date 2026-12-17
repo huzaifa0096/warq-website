@@ -152,7 +152,7 @@ button.button{border:0;font-family:inherit;cursor:pointer}
 <p class="desk-lead">The same calm reader, now on your PC. Open your EPUBs and PDFs on a bigger screen, keep your highlights and notes, and let Warq read to you.</p>
 <ul class="desk-list"><li>EPUB &amp; PDF books you own</li><li>Highlights, notes and bookmarks</li><li>Offline read-aloud voices</li><li>No account, no ads</li></ul>
 <div class="actions"><button class="button win" type="button" data-win><svg class="win-logo" width="17" height="17" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M0 0h8.5v8.5H0zM9.5 0H18v8.5H9.5zM0 9.5h8.5V18H0zM9.5 9.5H18V18H9.5z"/></svg><span>Download for Windows</span></button></div>
-<p class="desk-meta">Version 1.0.9<i></i>Windows 10 &amp; 11<i></i>x64 &amp; ARM64<i></i>232 MB</p>
+<p class="desk-meta">Version 1.0.10<i></i>Windows 10 &amp; 11<i></i>x64 &amp; ARM64<i></i>232 MB</p>
 </div>
 </div>
 </div></section>
@@ -261,7 +261,7 @@ for (const choice of choices) {
 }
 
 // Windows installer: start the download without leaving the page
-const INSTALLER = "https://github.com/ibaadnaeem/warq-site/releases/download/windows-1.0.9/Warq-Setup-1.0.9.exe";
+const INSTALLER = "https://github.com/ibaadnaeem/warq-site/releases/download/windows-1.0.10/Warq-Setup-1.0.10.exe";
 const toast = document.querySelector("#toast");
 const go = document.querySelector("#toast-go");
 let hide;
@@ -274,7 +274,7 @@ const say = (title, text, offer) => {
   hide = setTimeout(() => toast.hidden = true, offer ? 12000 : 8000);
 };
 const download = () => {
-  say("Your download is starting", "Open Warq-Setup-1.0.9.exe from your downloads to install.");
+  say("Your download is starting", "Open Warq-Setup-1.0.10.exe from your downloads to install.");
   location.assign(INSTALLER);
 };
 const onWindows = /Windows/.test(navigator.userAgent);
